@@ -3747,3 +3747,41 @@ This generated password is for development use only. Your security configuration
 14-Feb-2026 23:15:22 INFO - Closing JPA EntityManagerFactory for persistence unit 'default'
 14-Feb-2026 23:15:22 INFO - HikariPool-1 - Shutdown initiated...
 14-Feb-2026 23:15:22 INFO - HikariPool-1 - Shutdown completed.
+14-Feb-2026 23:15:33 INFO - HV000001: Hibernate Validator 8.0.2.Final
+14-Feb-2026 23:15:33 INFO - Starting LibraryManagementSystemApplication using Java 21.0.9 with PID 11240 (C:\Users\Taniya\Desktop\Security-Library\Library-backend\target\classes started by Taniya in C:\Users\Taniya\Desktop\Security-Library\Library-backend)
+14-Feb-2026 23:15:33 INFO - No active profile set, falling back to 1 default profile: "default"
+14-Feb-2026 23:15:34 INFO - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+14-Feb-2026 23:15:34 INFO - Finished Spring Data repository scanning in 71 ms. Found 5 JPA repository interfaces.
+14-Feb-2026 23:15:35 INFO - Tomcat initialized with port 8080 (http)
+14-Feb-2026 23:15:35 INFO - Initializing ProtocolHandler ["http-nio-8080"]
+14-Feb-2026 23:15:35 INFO - Starting service [Tomcat]
+14-Feb-2026 23:15:35 INFO - Starting Servlet engine: [Apache Tomcat/10.1.41]
+14-Feb-2026 23:15:35 INFO - Initializing Spring embedded WebApplicationContext
+14-Feb-2026 23:15:35 INFO - Root WebApplicationContext: initialization completed in 1929 ms
+14-Feb-2026 23:15:35 INFO - HHH000204: Processing PersistenceUnitInfo [name: default]
+14-Feb-2026 23:15:35 INFO - HHH000412: Hibernate ORM core version 6.6.15.Final
+14-Feb-2026 23:15:35 INFO - HHH000026: Second-level cache disabled
+14-Feb-2026 23:15:36 INFO - No LoadTimeWeaver setup: ignoring JPA class transformer
+14-Feb-2026 23:15:36 INFO - HikariPool-1 - Starting...
+14-Feb-2026 23:15:36 INFO - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1bbb48dd
+14-Feb-2026 23:15:36 INFO - HikariPool-1 - Start completed.
+14-Feb-2026 23:15:36 INFO - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+14-Feb-2026 23:15:37 INFO - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+14-Feb-2026 23:15:37 INFO - Initialized JPA EntityManagerFactory for persistence unit 'default'
+14-Feb-2026 23:15:38 INFO - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+14-Feb-2026 23:15:38 WARN - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+14-Feb-2026 23:15:38 WARN - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+14-Feb-2026 23:15:39 INFO - Exposing 1 endpoint beneath base path '/actuator'
+14-Feb-2026 23:15:39 INFO - Starting ProtocolHandler ["http-nio-8080"]
+14-Feb-2026 23:15:39 INFO - Tomcat started on port 8080 (http) with context path '/'
+14-Feb-2026 23:15:39 INFO - Started LibraryManagementSystemApplication in 6.914 seconds (process running for 7.765)
+14-Feb-2026 23:16:42 INFO - Initializing Spring DispatcherServlet 'dispatcherServlet'
+14-Feb-2026 23:16:42 INFO - Initializing Servlet 'dispatcherServlet'
+14-Feb-2026 23:16:42 INFO - Completed initialization in 1 ms
