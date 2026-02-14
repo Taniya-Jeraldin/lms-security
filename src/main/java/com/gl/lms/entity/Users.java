@@ -23,6 +23,15 @@ public class Users {
     @Column(name="email",nullable = false, unique = true)
     private String email;
 
+    // Password for authentication
+    @Column(nullable = false)
+    private String password;
+
+    // Role for authorization (ADMIN / USER)
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private Role role;
+
     @OneToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "library_cards_id", nullable = false)
     private LibraryCards libraryCards;
