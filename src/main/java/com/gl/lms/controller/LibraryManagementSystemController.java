@@ -26,7 +26,7 @@ import java.util.List;
 public class LibraryManagementSystemController {
 
   
-  private LibraryManagementSystemService libraryManagementSystemService;
+  private final LibraryManagementSystemService libraryManagementSystemService;
 
     @PostMapping("/add-user-and-issue-library-card")
     public ResponseEntity<ResponseDTO> addUserAndIssueLibraryCard(@RequestBody @Valid UsersDTO usersDTO) throws  LibraryManagementSystemException{

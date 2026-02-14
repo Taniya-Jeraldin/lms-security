@@ -17,19 +17,19 @@ import java.util.List;
 public  class LibraryManagementSystemServiceImpl implements LibraryManagementSystemService {
 
    
-    private UsersRepository usersRepository;
+    private final UsersRepository usersRepository;
 
     
-    private AuthorsRepository authorsRepository;
+    private final AuthorsRepository authorsRepository;
 
    
-    private BooksRepository booksRepository;
+    private final BooksRepository booksRepository;
 
    
-    private LibraryCardsRepository libraryCardsRepository;
+    private final LibraryCardsRepository libraryCardsRepository;
 
    
-    private ReviewsRepository reviewsRepository;
+    private final ReviewsRepository reviewsRepository;
 
     @Override
     public ResponseDTO addUserAndIssueLibraryCard(UsersDTO usersDTO) throws LibraryManagementSystemException {
