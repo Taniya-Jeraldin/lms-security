@@ -24,12 +24,12 @@ public class Users {
     private String email;
 
     // Password for authentication
-    @Column(nullable = false)
+    @Column(name = "password", nullable = false)
     private String password;
 
     // Role for authorization (ADMIN / USER)
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
+    @Column(name = "role", nullable = false)
     private Role role;
 
     @OneToOne(cascade = CascadeType.ALL)

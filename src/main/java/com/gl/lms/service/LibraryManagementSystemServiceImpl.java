@@ -4,8 +4,9 @@ import com.gl.lms.dto.*;
 import com.gl.lms.entity.*;
 import com.gl.lms.exception.LibraryManagementSystemException;
 import com.gl.lms.repository.*;
-
+import com.gl.lms.entity.Role;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.crypto.password.PasswordEncoder;
 
 import org.springframework.stereotype.Service;
 
@@ -31,6 +32,8 @@ public  class LibraryManagementSystemServiceImpl implements LibraryManagementSys
    
     private final ReviewsRepository reviewsRepository;
 
+    private final PasswordEncoder passwordEncoder;
+
     @Override
     public ResponseDTO addUserAndIssueLibraryCard(UsersDTO usersDTO) throws LibraryManagementSystemException {
 
@@ -45,6 +48,9 @@ public  class LibraryManagementSystemServiceImpl implements LibraryManagementSys
 //      user.setId(usersDTO.getId());
       user.setName(usersDTO.getName());
       user.setEmail(usersDTO.getEmail());
+
+      user.setPassword(passwordEncoder.encode(usersDTO.getPassword()));
+      user.setRole(Role.valueOf(usersDTO.getRole()));
 
       LibraryCards libraryCards = new LibraryCards();
       libraryCards.setIssueDate(usersDTO.getLibraryCardsDTO().getIssueDate());

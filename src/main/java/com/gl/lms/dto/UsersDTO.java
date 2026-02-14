@@ -24,6 +24,12 @@ public class UsersDTO {
     @Email(message = "Email should be in valid format")
     private String email;
 
+    @NotBlank(message = "Password should not be blank")
+    private String password;
+
+    @NotBlank(message = "Role should not be blank")
+    private String role;
+
     @NotNull(message = "LibraryCardsDTO should not be null ")
     @Valid
     private LibraryCardsDTO libraryCardsDTO;
