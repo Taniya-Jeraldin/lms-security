@@ -15,6 +15,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 import com.gl.lms.dto.AuthorsDTO;
+import org.springframework.security.access.prepost.PreAuthorize;
+import com.gl.lms.dto.DeleteUserRequest;
 
 import java.util.List;
 
@@ -28,6 +30,7 @@ public class LibraryManagementSystemController {
   
   private final LibraryManagementSystemService libraryManagementSystemService;
 
+    @PreAuthorize("hasRole('ADMIN')")
     @PostMapping("/add-user-and-issue-library-card")
     public ResponseEntity<ResponseDTO> addUserAndIssueLibraryCard(@RequestBody @Valid UsersDTO usersDTO) throws  LibraryManagementSystemException{
 
@@ -36,7 +39,7 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<ResponseDTO>(responseDTO, HttpStatus.CREATED);
     }
 
-
+    @PreAuthorize("hasAnyRole('ADMIN','USER')")
     @GetMapping(value="/fetch-user-and-issued-library-card/{email}")
     public ResponseEntity<UsersDTO> fetchUserAndIssuedLibraryCardByEmail(@PathVariable @Email(message = "Email should be in valid format") String email) throws LibraryManagementSystemException{
 
@@ -45,6 +48,7 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<>(usersDTO, HttpStatus.OK);
     }
 
+    @PreAuthorize("hasRole('ADMIN')")
     @PutMapping(value = "update-name/{email}/{updatedName}")
     public ResponseEntity<ResponseDTO> updateName(@PathVariable   @Email(message = "Email should be in valid format") String email, @PathVariable   @NotBlank(message = "name should not be null") String updatedName) throws LibraryManagementSystemException{
 
@@ -53,13 +57,19 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<>(responseDTO, HttpStatus.OK);
     }
 
-    @DeleteMapping("delete-user/{email}")
-    public ResponseEntity<ResponseDTO> deleteUserAndAssociatedLibraryCard(@PathVariable   @Email(message = "Email should be in valid format") String email) throws LibraryManagementSystemException{
+    @PreAuthorize("hasRole('ADMIN')")
+    @DeleteMapping("delete-user")
+    public ResponseEntity<ResponseDTO> deleteUserAndAssociatedLibraryCard(
+            @RequestBody @Valid DeleteUserRequest request
+    ) throws LibraryManagementSystemException {
 
-        ResponseDTO responseDTO = libraryManagementSystemService.deleteUserAndAssociatedLibraryCard(email);
+        ResponseDTO responseDTO =
+                libraryManagementSystemService.deleteUserAndAssociatedLibraryCard(request.getEmail());
+
         return new ResponseEntity<>(responseDTO, HttpStatus.OK);
     }
 
+    @PreAuthorize("hasRole('ADMIN')")
     @PostMapping(value = "add-author-and-books")
     public ResponseEntity<ResponseDTO> addAuthorAndBooks(@RequestBody @Valid AuthorsDTO authorsDTO) throws LibraryManagementSystemException{
 
@@ -67,6 +77,7 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<>(responseDTO, HttpStatus.CREATED);
     }
 
+    @PreAuthorize("hasAnyRole('ADMIN','USER')")
     @PostMapping(value = "/add-reviews/{title}")
     public ResponseEntity<ResponseDTO> addReviews(@PathVariable  @NotBlank(message = "Title should not be null or blank") String title,@RequestBody @Valid ReviewsDTO reviewsDTO) throws LibraryManagementSystemException {
 
@@ -74,6 +85,7 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<>(responseDTO, HttpStatus.CREATED);
     }
 
+    @PreAuthorize("hasAnyRole('ADMIN','USER')")
     @GetMapping(value ="/fetchBookDetailsAndReviews/{title}" )
     public ResponseEntity<List<ReviewsDTO>> fetchBookDetailsAndReviews(@PathVariable  @NotBlank(message = "Title should not be null or blank") String title) throws LibraryManagementSystemException {
 
@@ -81,6 +93,7 @@ public class LibraryManagementSystemController {
         return new ResponseEntity<>(reviewsdto, HttpStatus.OK);
     }
 
+    @PreAuthorize("hasRole('ADMIN')")
     @DeleteMapping(value = "/delete-book/{title}")
     public ResponseEntity<ResponseDTO> deleteBookAndAssociatedReviews(@PathVariable  @NotBlank(message = "Title should not be null or blank") String title) throws LibraryManagementSystemException {
         ResponseDTO responseDTO = libraryManagementSystemService.deleteBookAndAssociatedReviews(title);
