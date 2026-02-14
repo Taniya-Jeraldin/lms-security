@@ -27,7 +27,7 @@ public class AuthorsDTO {
 
     @NotEmpty(message = "Books should not be null or empty")
     @Valid
-    private List<BooksDTO> booksDTOS;
+    private List<BooksDTO> books;
 
 }
 
