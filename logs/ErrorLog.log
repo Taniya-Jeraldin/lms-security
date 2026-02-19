@@ -3877,3 +3877,213 @@ This generated password is for development use only. Your security configuration
 14-Feb-2026 23:44:41 INFO - Completed initialization in 2 ms
 14-Feb-2026 23:45:35 ERROR - org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
 14-Feb-2026 23:45:57 INFO - Init duration for springdoc-openapi is: 362 ms
+14-Feb-2026 23:48:18 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException with 3 errors: [Field error in object 'authorsDTO' on field 'name': rejected value [null]; codes [NotNull.authorsDTO.name,NotNull.name,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.name,name]; arguments []; default message [name]]; default message [Name should not be null]] [Field error in object 'authorsDTO' on field 'booksDTOS': rejected value [null]; codes [NotEmpty.authorsDTO.booksDTOS,NotEmpty.booksDTOS,NotEmpty.java.util.List,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.booksDTOS,booksDTOS]; arguments []; default message [booksDTOS]]; default message [Books should not be null or empty]] [Field error in object 'authorsDTO' on field 'name': rejected value [null]; codes [NotBlank.authorsDTO.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.name,name]; arguments []; default message [name]]; default message [Name should not be blank]] 
+14-Feb-2026 23:50:11 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'booksDTOS': rejected value [null]; codes [NotEmpty.authorsDTO.booksDTOS,NotEmpty.booksDTOS,NotEmpty.java.util.List,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.booksDTOS,booksDTOS]; arguments []; default message [booksDTOS]]; default message [Books should not be null or empty]] 
+14-Feb-2026 23:53:08 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'name': rejected value [Robert Martin 2]; codes [Pattern.authorsDTO.name,Pattern.name,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.name,name]; arguments []; default message [name],[Ljakarta.validation.constraints.Pattern$Flag;@307638e,[A-Z][a-z]+\s[A-Z][a-z]+]; default message [Name should be exactly 2 words]] 
+14-Feb-2026 23:53:22 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'name': rejected value [Robert Martin2]; codes [Pattern.authorsDTO.name,Pattern.name,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.name,name]; arguments []; default message [name],[Ljakarta.validation.constraints.Pattern$Flag;@307638e,[A-Z][a-z]+\s[A-Z][a-z]+]; default message [Name should be exactly 2 words]] 
+14-Feb-2026 23:53:43 ERROR - org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
+14-Feb-2026 23:53:46 ERROR - org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
+15-Feb-2026 12:00:12 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11h27m49s624ms347µs700ns).
+15-Feb-2026 15:28:43 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h29s633ms472µs800ns).
+15-Feb-2026 19:36:30 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4h7m56s207ms920µs400ns).
+15-Feb-2026 22:41:55 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m52s758ms445µs400ns).
+16-Feb-2026 01:53:56 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h30s53ms723µs300ns).
+16-Feb-2026 07:56:08 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h2m20s4ms513µs600ns).
+16-Feb-2026 09:24:22 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h15m43s618ms238µs).
+16-Feb-2026 12:57:54 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h2m59s973ms320µs900ns).
+16-Feb-2026 15:59:57 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h31s376ms316µs600ns).
+16-Feb-2026 17:18:24 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m34s373ms124µs200ns).
+16-Feb-2026 18:53:38 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54m13s290ms326µs400ns).
+17-Feb-2026 01:11:20 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h9s562ms544µs300ns).
+17-Feb-2026 08:47:06 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7h35m53s2ms283µs400ns).
+17-Feb-2026 11:17:44 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m5s162ms323µs500ns).
+17-Feb-2026 17:23:06 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h11m28s847ms403µs200ns).
+17-Feb-2026 17:57:39 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m32s839ms683µs).
+18-Feb-2026 15:49:45 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=21h21m13s33ms674µs600ns).
+18-Feb-2026 15:53:37 INFO - Commencing graceful shutdown. Waiting for active requests to complete
+18-Feb-2026 15:53:37 INFO - Graceful shutdown complete
+18-Feb-2026 15:53:37 INFO - Closing JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 15:53:37 INFO - HikariPool-1 - Shutdown initiated...
+18-Feb-2026 15:53:37 INFO - HikariPool-1 - Shutdown completed.
+18-Feb-2026 16:04:04 INFO - HV000001: Hibernate Validator 8.0.2.Final
+18-Feb-2026 16:04:04 INFO - Starting LibraryManagementSystemApplication using Java 21.0.9 with PID 6680 (C:\Users\Taniya\Desktop\Security-Library\Library-backend\target\classes started by Taniya in C:\Users\Taniya\Desktop\Security-Library\Library-backend)
+18-Feb-2026 16:04:04 INFO - No active profile set, falling back to 1 default profile: "default"
+18-Feb-2026 16:04:06 INFO - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+18-Feb-2026 16:04:06 INFO - Finished Spring Data repository scanning in 95 ms. Found 5 JPA repository interfaces.
+18-Feb-2026 16:04:07 INFO - Tomcat initialized with port 8080 (http)
+18-Feb-2026 16:04:07 INFO - Initializing ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:04:07 INFO - Starting service [Tomcat]
+18-Feb-2026 16:04:07 INFO - Starting Servlet engine: [Apache Tomcat/10.1.41]
+18-Feb-2026 16:04:07 INFO - Initializing Spring embedded WebApplicationContext
+18-Feb-2026 16:04:07 INFO - Root WebApplicationContext: initialization completed in 3186 ms
+18-Feb-2026 16:04:08 INFO - HHH000204: Processing PersistenceUnitInfo [name: default]
+18-Feb-2026 16:04:08 INFO - HHH000412: Hibernate ORM core version 6.6.15.Final
+18-Feb-2026 16:04:08 INFO - HHH000026: Second-level cache disabled
+18-Feb-2026 16:04:09 INFO - No LoadTimeWeaver setup: ignoring JPA class transformer
+18-Feb-2026 16:04:09 INFO - HikariPool-1 - Starting...
+18-Feb-2026 16:04:09 INFO - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5d20195b
+18-Feb-2026 16:04:09 INFO - HikariPool-1 - Start completed.
+18-Feb-2026 16:04:10 INFO - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+18-Feb-2026 16:04:11 INFO - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+18-Feb-2026 16:04:12 INFO - Initialized JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 16:04:13 INFO - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+18-Feb-2026 16:04:13 WARN - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+18-Feb-2026 16:04:13 WARN - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+18-Feb-2026 16:04:14 INFO - Exposing 1 endpoint beneath base path '/actuator'
+18-Feb-2026 16:04:15 INFO - Starting ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:04:15 INFO - Tomcat started on port 8080 (http) with context path '/'
+18-Feb-2026 16:04:15 INFO - Started LibraryManagementSystemApplication in 11.858 seconds (process running for 12.973)
+18-Feb-2026 16:06:31 INFO - Commencing graceful shutdown. Waiting for active requests to complete
+18-Feb-2026 16:06:31 INFO - Graceful shutdown complete
+18-Feb-2026 16:06:31 INFO - Closing JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 16:06:31 INFO - HikariPool-1 - Shutdown initiated...
+18-Feb-2026 16:06:31 INFO - HikariPool-1 - Shutdown completed.
+18-Feb-2026 16:06:45 INFO - HV000001: Hibernate Validator 8.0.2.Final
+18-Feb-2026 16:06:45 INFO - Starting LibraryManagementSystemApplication using Java 21.0.9 with PID 9284 (C:\Users\Taniya\Desktop\Security-Library\Library-backend\target\classes started by Taniya in C:\Users\Taniya\Desktop\Security-Library\Library-backend)
+18-Feb-2026 16:06:45 INFO - No active profile set, falling back to 1 default profile: "default"
+18-Feb-2026 16:06:46 INFO - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+18-Feb-2026 16:06:46 INFO - Finished Spring Data repository scanning in 80 ms. Found 5 JPA repository interfaces.
+18-Feb-2026 16:06:47 INFO - Tomcat initialized with port 8080 (http)
+18-Feb-2026 16:06:47 INFO - Initializing ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:06:47 INFO - Starting service [Tomcat]
+18-Feb-2026 16:06:47 INFO - Starting Servlet engine: [Apache Tomcat/10.1.41]
+18-Feb-2026 16:06:47 INFO - Initializing Spring embedded WebApplicationContext
+18-Feb-2026 16:06:47 INFO - Root WebApplicationContext: initialization completed in 2353 ms
+18-Feb-2026 16:06:48 INFO - HHH000204: Processing PersistenceUnitInfo [name: default]
+18-Feb-2026 16:06:48 INFO - HHH000412: Hibernate ORM core version 6.6.15.Final
+18-Feb-2026 16:06:48 INFO - HHH000026: Second-level cache disabled
+18-Feb-2026 16:06:48 INFO - No LoadTimeWeaver setup: ignoring JPA class transformer
+18-Feb-2026 16:06:48 INFO - HikariPool-1 - Starting...
+18-Feb-2026 16:06:48 INFO - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@430212cb
+18-Feb-2026 16:06:48 INFO - HikariPool-1 - Start completed.
+18-Feb-2026 16:06:49 INFO - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+18-Feb-2026 16:06:50 INFO - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+18-Feb-2026 16:06:51 INFO - Initialized JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 16:06:51 INFO - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+18-Feb-2026 16:06:51 WARN - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+18-Feb-2026 16:06:52 WARN - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+18-Feb-2026 16:06:52 INFO - Exposing 1 endpoint beneath base path '/actuator'
+18-Feb-2026 16:06:53 INFO - Starting ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:06:53 INFO - Tomcat started on port 8080 (http) with context path '/'
+18-Feb-2026 16:06:53 INFO - Started LibraryManagementSystemApplication in 9.082 seconds (process running for 10.041)
+18-Feb-2026 16:09:08 INFO - Initializing Spring DispatcherServlet 'dispatcherServlet'
+18-Feb-2026 16:09:08 INFO - Initializing Servlet 'dispatcherServlet'
+18-Feb-2026 16:09:08 INFO - Completed initialization in 5 ms
+18-Feb-2026 16:10:53 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addUserAndIssueLibraryCard(com.gl.lms.dto.UsersDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'usersDTO' on field 'libraryCardsDTO.issueDate': rejected value [2026-02-14]; codes [FutureOrPresent.usersDTO.libraryCardsDTO.issueDate,FutureOrPresent.libraryCardsDTO.issueDate,FutureOrPresent.issueDate,FutureOrPresent.java.time.LocalDate,FutureOrPresent]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [usersDTO.libraryCardsDTO.issueDate,libraryCardsDTO.issueDate]; arguments []; default message [libraryCardsDTO.issueDate]]; default message [Issue date should be of present or future]] 
+18-Feb-2026 16:17:05 INFO - Init duration for springdoc-openapi is: 986 ms
+18-Feb-2026 16:25:13 ERROR - org.springframework.web.servlet.resource.NoResourceFoundException: No static resource fetchBookDetailsAndReviews/Clean%20Code.
+18-Feb-2026 16:35:06 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addReviews(java.lang.String,com.gl.lms.dto.ReviewsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'reviewsDTO' on field 'booksDTO': rejected value [null]; codes [NotNull.reviewsDTO.booksDTO,NotNull.booksDTO,NotNull.com.gl.lms.dto.BooksDTO,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [reviewsDTO.booksDTO,booksDTO]; arguments []; default message [booksDTO]]; default message [Books can not be null]] 
+18-Feb-2026 16:36:57 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addReviews(java.lang.String,com.gl.lms.dto.ReviewsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'reviewsDTO' on field 'booksDTO': rejected value [null]; codes [NotNull.reviewsDTO.booksDTO,NotNull.booksDTO,NotNull.com.gl.lms.dto.BooksDTO,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [reviewsDTO.booksDTO,booksDTO]; arguments []; default message [booksDTO]]; default message [Books can not be null]] 
+18-Feb-2026 16:37:03 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addReviews(java.lang.String,com.gl.lms.dto.ReviewsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'reviewsDTO' on field 'booksDTO': rejected value [null]; codes [NotNull.reviewsDTO.booksDTO,NotNull.booksDTO,NotNull.com.gl.lms.dto.BooksDTO,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [reviewsDTO.booksDTO,booksDTO]; arguments []; default message [booksDTO]]; default message [Books can not be null]] 
+18-Feb-2026 16:39:15 INFO - Commencing graceful shutdown. Waiting for active requests to complete
+18-Feb-2026 16:39:15 INFO - Graceful shutdown complete
+18-Feb-2026 16:39:15 INFO - Closing JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 16:39:15 INFO - HikariPool-1 - Shutdown initiated...
+18-Feb-2026 16:39:15 INFO - HikariPool-1 - Shutdown completed.
+18-Feb-2026 16:39:41 INFO - HV000001: Hibernate Validator 8.0.2.Final
+18-Feb-2026 16:39:41 INFO - Starting LibraryManagementSystemApplication using Java 21.0.9 with PID 22696 (C:\Users\Taniya\Desktop\Security-Library\Library-backend\target\classes started by Taniya in C:\Users\Taniya\Desktop\Security-Library\Library-backend)
+18-Feb-2026 16:39:41 INFO - No active profile set, falling back to 1 default profile: "default"
+18-Feb-2026 16:39:42 INFO - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+18-Feb-2026 16:39:43 INFO - Finished Spring Data repository scanning in 75 ms. Found 5 JPA repository interfaces.
+18-Feb-2026 16:39:44 INFO - Tomcat initialized with port 8080 (http)
+18-Feb-2026 16:39:44 INFO - Initializing ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:39:44 INFO - Starting service [Tomcat]
+18-Feb-2026 16:39:44 INFO - Starting Servlet engine: [Apache Tomcat/10.1.41]
+18-Feb-2026 16:39:44 INFO - Initializing Spring embedded WebApplicationContext
+18-Feb-2026 16:39:44 INFO - Root WebApplicationContext: initialization completed in 2622 ms
+18-Feb-2026 16:39:44 INFO - HHH000204: Processing PersistenceUnitInfo [name: default]
+18-Feb-2026 16:39:45 INFO - HHH000412: Hibernate ORM core version 6.6.15.Final
+18-Feb-2026 16:39:45 INFO - HHH000026: Second-level cache disabled
+18-Feb-2026 16:39:45 INFO - No LoadTimeWeaver setup: ignoring JPA class transformer
+18-Feb-2026 16:39:45 INFO - HikariPool-1 - Starting...
+18-Feb-2026 16:39:45 INFO - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6493f780
+18-Feb-2026 16:39:45 INFO - HikariPool-1 - Start completed.
+18-Feb-2026 16:39:46 INFO - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+18-Feb-2026 16:39:47 INFO - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+18-Feb-2026 16:39:47 INFO - Initialized JPA EntityManagerFactory for persistence unit 'default'
+18-Feb-2026 16:39:48 INFO - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+18-Feb-2026 16:39:48 WARN - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+18-Feb-2026 16:39:49 WARN - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+18-Feb-2026 16:39:50 INFO - Exposing 1 endpoint beneath base path '/actuator'
+18-Feb-2026 16:39:51 INFO - Starting ProtocolHandler ["http-nio-8080"]
+18-Feb-2026 16:39:51 INFO - Tomcat started on port 8080 (http) with context path '/'
+18-Feb-2026 16:39:52 INFO - Started LibraryManagementSystemApplication in 11.175 seconds (process running for 12.2)
+18-Feb-2026 16:39:56 INFO - Initializing Spring DispatcherServlet 'dispatcherServlet'
+18-Feb-2026 16:39:56 INFO - Initializing Servlet 'dispatcherServlet'
+18-Feb-2026 16:39:56 INFO - Completed initialization in 1 ms
+18-Feb-2026 16:40:17 ERROR - org.springframework.web.servlet.resource.NoResourceFoundException: No static resource LMS/add-reviews/Clean%20Code.
+18-Feb-2026 16:40:25 ERROR - org.springframework.web.servlet.resource.NoResourceFoundException: No static resource LMS/add-reviews/Clean%20Code.
+18-Feb-2026 16:40:27 ERROR - org.springframework.web.servlet.resource.NoResourceFoundException: No static resource LMS/add-reviews/Clean%20Code.
+18-Feb-2026 16:45:22 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addReviews(java.lang.String,com.gl.lms.dto.ReviewsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'reviewsDTO' on field 'rating': rejected value [8]; codes [Max.reviewsDTO.rating,Max.rating,Max.java.lang.Integer,Max]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [reviewsDTO.rating,rating]; arguments []; default message [rating],5]; default message [Rating must me at most 5]] 
+18-Feb-2026 16:48:35 ERROR - com.gl.lms.exception.LibraryManagementSystemException: User does not exists
+18-Feb-2026 16:48:35 ERROR - com.gl.lms.exception.LibraryManagementSystemException: User does not exists
+18-Feb-2026 16:49:55 ERROR - org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
+18-Feb-2026 17:38:43 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m57s393ms511µs500ns).
+18-Feb-2026 18:13:12 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addUserAndIssueLibraryCard(com.gl.lms.dto.UsersDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'usersDTO' on field 'name': rejected value [taniya Kavindya]; codes [Pattern.usersDTO.name,Pattern.name,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [usersDTO.name,name]; arguments []; default message [name],[Ljakarta.validation.constraints.Pattern$Flag;@7aa1647c,[A-Z][a-z]+\s[A-Z][a-z]+]; default message [Name should be exactly 2 words]] 
+18-Feb-2026 18:13:45 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addUserAndIssueLibraryCard(com.gl.lms.dto.UsersDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'usersDTO' on field 'name': rejected value [taniya jeraldin]; codes [Pattern.usersDTO.name,Pattern.name,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [usersDTO.name,name]; arguments []; default message [name],[Ljakarta.validation.constraints.Pattern$Flag;@7aa1647c,[A-Z][a-z]+\s[A-Z][a-z]+]; default message [Name should be exactly 2 words]] 
+18-Feb-2026 18:17:28 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addUserAndIssueLibraryCard(com.gl.lms.dto.UsersDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'usersDTO' on field 'name': rejected value [nim jeraldin]; codes [Pattern.usersDTO.name,Pattern.name,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [usersDTO.name,name]; arguments []; default message [name],[Ljakarta.validation.constraints.Pattern$Flag;@7aa1647c,[A-Z][a-z]+\s[A-Z][a-z]+]; default message [Name should be exactly 2 words]] 
+18-Feb-2026 18:25:33 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'books': rejected value [null]; codes [NotEmpty.authorsDTO.books,NotEmpty.books,NotEmpty.java.util.List,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.books,books]; arguments []; default message [books]]; default message [Books should not be null or empty]] 
+18-Feb-2026 18:27:12 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'books': rejected value [null]; codes [NotEmpty.authorsDTO.books,NotEmpty.books,NotEmpty.java.util.List,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.books,books]; arguments []; default message [books]]; default message [Books should not be null or empty]] 
+18-Feb-2026 18:39:22 ERROR - org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.gl.lms.dto.ResponseDTO> com.gl.lms.controller.LibraryManagementSystemController.addAuthorAndBooks(com.gl.lms.dto.AuthorsDTO) throws com.gl.lms.exception.LibraryManagementSystemException: [Field error in object 'authorsDTO' on field 'books': rejected value [null]; codes [NotEmpty.authorsDTO.books,NotEmpty.books,NotEmpty.java.util.List,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [authorsDTO.books,books]; arguments []; default message [books]]; default message [Books should not be null or empty]] 
+18-Feb-2026 20:18:58 ERROR - org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
+19-Feb-2026 07:52:27 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10h47m16s294ms643µs300ns).
+19-Feb-2026 13:06:50 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m17s634ms823µs900ns).
+19-Feb-2026 17:29:59 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h7s112ms678µs).
+19-Feb-2026 17:58:22 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m31s68ms394µs700ns).
+19-Feb-2026 20:23:51 WARN - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m25s458ms998µs800ns).
+19-Feb-2026 21:10:46 INFO - HV000001: Hibernate Validator 8.0.2.Final
+19-Feb-2026 21:10:46 INFO - Starting LibraryManagementSystemApplication using Java 21.0.9 with PID 13632 (C:\Users\Taniya\Desktop\Security-Library\Library-backend\target\classes started by Taniya in C:\Users\Taniya\Desktop\Security-Library\Library-backend)
+19-Feb-2026 21:10:46 INFO - No active profile set, falling back to 1 default profile: "default"
+19-Feb-2026 21:10:48 INFO - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+19-Feb-2026 21:10:48 INFO - Finished Spring Data repository scanning in 93 ms. Found 5 JPA repository interfaces.
+19-Feb-2026 21:10:49 INFO - Tomcat initialized with port 8080 (http)
+19-Feb-2026 21:10:49 INFO - Initializing ProtocolHandler ["http-nio-8080"]
+19-Feb-2026 21:10:49 INFO - Starting service [Tomcat]
+19-Feb-2026 21:10:49 INFO - Starting Servlet engine: [Apache Tomcat/10.1.41]
+19-Feb-2026 21:10:49 INFO - Initializing Spring embedded WebApplicationContext
+19-Feb-2026 21:10:49 INFO - Root WebApplicationContext: initialization completed in 3081 ms
+19-Feb-2026 21:10:49 INFO - HHH000204: Processing PersistenceUnitInfo [name: default]
+19-Feb-2026 21:10:50 INFO - HHH000412: Hibernate ORM core version 6.6.15.Final
+19-Feb-2026 21:10:50 INFO - HHH000026: Second-level cache disabled
+19-Feb-2026 21:10:50 INFO - No LoadTimeWeaver setup: ignoring JPA class transformer
+19-Feb-2026 21:10:50 INFO - HikariPool-1 - Starting...
+19-Feb-2026 21:10:51 INFO - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6493f780
+19-Feb-2026 21:10:51 INFO - HikariPool-1 - Start completed.
+19-Feb-2026 21:10:51 INFO - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+19-Feb-2026 21:10:53 INFO - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+19-Feb-2026 21:10:54 INFO - Initialized JPA EntityManagerFactory for persistence unit 'default'
+19-Feb-2026 21:10:55 INFO - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+19-Feb-2026 21:10:55 WARN - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+19-Feb-2026 21:10:55 WARN - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+19-Feb-2026 21:10:56 INFO - Exposing 1 endpoint beneath base path '/actuator'
+19-Feb-2026 21:10:58 INFO - Starting ProtocolHandler ["http-nio-8080"]
+19-Feb-2026 21:10:58 INFO - Tomcat started on port 8080 (http) with context path '/'
+19-Feb-2026 21:10:58 INFO - Started LibraryManagementSystemApplication in 13.36 seconds (process running for 14.527)

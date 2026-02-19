@@ -146,7 +146,7 @@ public  class LibraryManagementSystemServiceImpl implements LibraryManagementSys
         List<Books> ListOfBooks=new ArrayList<>();
 
 
-        for(BooksDTO booksDTO : authorsDTO.getBooksDTOS()){
+        for (BooksDTO booksDTO : authorsDTO.getBooks()) {
             Books book = new Books();
             book.setTitle(booksDTO.getTitle());
             ListOfBooks.add(book);

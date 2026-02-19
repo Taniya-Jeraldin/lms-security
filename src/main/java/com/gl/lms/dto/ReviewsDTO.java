@@ -23,8 +23,6 @@ public class ReviewsDTO {
     @NotBlank(message = "Comment should not be null or blank")
     private String comment;
 
-    @NotNull(message = "Books can not be null")
-    @Valid
-    private BooksDTO booksDTO;
+    private BooksDTO booksDTO; // only for response mapping
 
 }
